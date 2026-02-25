@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behrad Asgari | Mechanical Engineer</title>
+  <style>
+    /* Reset and basic styles */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    a { color: #0077b5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { background: #0077b5; color: white; padding: 30px 20px; text-align: center; }
+    header img { width: 120px; border-radius: 50%; margin-bottom: 15px; }
+    header h1 { margin-bottom: 5px; }
+    header p { font-size: 1.1em; }
+
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    section h2 { color: #0077b5; margin-bottom: 20px; border-bottom: 2px solid #0077b5; display: inline-block; padding-bottom: 5px; }
+    ul { list-style: disc inside; margin-left: 20px; }
+
+    .project-card { background: white; padding: 20px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .skill-bar { background: #ddd; border-radius: 20px; overflow: hidden; margin-bottom: 10px; }
+    .skill-fill { height: 12px; background: #0077b5; width: 80%; }
+
+    footer { text-align: center; padding: 20px; background: #eee; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header / About Me -->
+  <header>
+    <img src="images/profile.jpg" alt="Behrad Asgari">
+    <h1>Behrad Asgari</h1>
+    <p>Mechanical Engineering Student | CAD & Simulation | SolidWorks, ANSYS</p>
+  </header>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m a Mechanical Engineering student at Azad University (IAU) in Arak, Iran. I’m passionate about CAD design, simulation, and innovative projects in CNC machines and electric vehicle powertrains.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>CNC Machines Research</h3>
+      <p>A research project on CNC machines, covering design, operation, and optimization.</p>
+      <a href="https://www.researchgate.net/publication/390542138_Research_Project_on_CNC_Machines" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>Electric Vehicle Powertrain</h3>
+      <p>Explained the complete workflow from battery to motion and powertrain design in electric vehicles.</p>
+      <a href="https://www.researchgate.net/publication/391392972_From_battery_to_motion_and_Electric_Vehicle_Powertrain_Explanation" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>SolidWorks</p>
+    <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+
+    <p>ANSYS</p>
+    <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+
+    <p>MATLAB / Simscape</p>
+    <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+
+    <p>CAD Modeling & Simulation</p>
+    <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/behrad-asgari/">linkedin.com/in/behrad-asgari</a></p>
+    <p>ResearchGate: <a href="https://www.researchgate.net/profile/Behrad-Asgari">ResearchGate Profile</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Behrad Asgari | All Rights Reserved
+  </footer>
+
+</body>
+</html>
